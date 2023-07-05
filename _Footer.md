@@ -1,5 +1,4 @@
-<div align="left">
-    <h2><strong>ezytdl :D</strong></h2>
+<div align="center">
     <a class="col-sm-2" href="https://github.com/sponsors/sylviiu">
         <img src="https://img.shields.io/github/sponsors/sylviiu?style=for-the-badge&logo=github&logoColor=white&label=SPONSORS&labelColor=black&color=black"/>
     </a>
