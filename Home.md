@@ -1,4 +1,4 @@
-<h1 align="center">
+<h1 align="left">
   <img src="https://raw.githubusercontent.com/sylviiu/ezytdl/main/res/img/heading.png" height="128px"/><br>
   Welcome to the ezytdl wiki
 </h1>
