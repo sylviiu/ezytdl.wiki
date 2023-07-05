@@ -3,6 +3,6 @@
   Welcome to the ezytdl wiki
 </h1>
 
-## Navigate the pages on the right side of your screen!
+### Navigate the pages on the right side of your screen!
 
 If you have any issues or concerns about the wiki, feel free to either open an issue or submit a PR against the wiki!
